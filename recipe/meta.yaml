@@ -71,7 +71,7 @@ outputs:
       requires:
         - {{ compiler('c') }}
         - {{ compiler('cxx') }}
-        - python 3.12
+        - python >=3
       commands:
         - cat $PREFIX/include/scotch.h  # [unix]
 {% for lib in ['scotch', 'scotcherr', 'scotcherrexit', 'esmumps'] %}
@@ -116,7 +116,7 @@ outputs:
       requires:
         - {{ compiler('c') }}
         - {{ compiler('cxx') }}
-        - python 3.12
+        - python >=3
       files:
         - test/test_ptscotch.cxx
         - test/test_scotch_dgraph_check.c
